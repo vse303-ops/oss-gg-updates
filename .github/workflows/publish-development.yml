@@ -1,0 +1,43 @@
+name: Publish OSS GG development builds
+
+# The OSS GG installer and the extension download Development builds from this
+# public repository without a GitHub account. Each build is committed under
+# development/v<version>/ together with its .sha256 files; this workflow checks
+# the checksums and publishes a release (never marked latest).
+on:
+  push:
+    paths:
+      - 'development/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-development
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish every build that has no release yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          for dir in development/v*/; do
+            tag=$(basename "$dir"); version=${tag#v}
+            [[ "$version" =~ ^[0-9]+(\.[0-9]+){3}$ ]] || { echo "::warning::skip $dir"; continue; }
+            archive="OSS_GG_Development_v$version.zip"; setup="OSS_GG_Development_Setup_x64.exe"
+            (cd "$dir" && sha256sum -c "$archive.sha256" "$setup.sha256")
+            unzip -p "$dir$archive" manifest.json | python3 -c "import json,sys; assert json.load(sys.stdin)['version']=='$version'"
+            if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then echo "$tag already published"; continue; fi
+            gh release create "$tag" "$dir$archive" "$dir$archive.sha256" "$dir$setup" "$dir$setup.sha256" \
+              --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "OSS GG $version — Development" \
+              --notes "Development build: Windows installer and extension ZIP. Installs and updates without a GitHub account." --latest=false
+          done
