@@ -1,0 +1,812 @@
+[
+  {
+    "tag_name": "v2.0.0.17",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 874827256
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 874827255
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.17.zip",
+        "state": "uploaded",
+        "id": 874827254
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.17.zip.sha256",
+        "state": "uploaded",
+        "id": 874827259
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.16",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 873856908
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 873856906
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.16.zip",
+        "state": "uploaded",
+        "id": 873856911
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.16.zip.sha256",
+        "state": "uploaded",
+        "id": 873856907
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.15",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 873751069
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 873751066
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.15.zip",
+        "state": "uploaded",
+        "id": 873751067
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.15.zip.sha256",
+        "state": "uploaded",
+        "id": 873751068
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.13",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 872687718
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 872687719
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.13.zip",
+        "state": "uploaded",
+        "id": 872687717
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.13.zip.sha256",
+        "state": "uploaded",
+        "id": 872687721
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.12",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 872625318
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 872625320
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.12.zip",
+        "state": "uploaded",
+        "id": 872625323
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.12.zip.sha256",
+        "state": "uploaded",
+        "id": 872625317
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.9",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 871852371
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 871852377
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.9.zip",
+        "state": "uploaded",
+        "id": 871852370
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.9.zip.sha256",
+        "state": "uploaded",
+        "id": 871852378
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.8",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 871544421
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 871544420
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.8.zip",
+        "state": "uploaded",
+        "id": 871544422
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.8.zip.sha256",
+        "state": "uploaded",
+        "id": 871544416
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.7",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 871034712
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 871034716
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.7.zip",
+        "state": "uploaded",
+        "id": 871034711
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.7.zip.sha256",
+        "state": "uploaded",
+        "id": 871034710
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.6",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 870734348
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 870734352
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.6.zip",
+        "state": "uploaded",
+        "id": 870734353
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.6.zip.sha256",
+        "state": "uploaded",
+        "id": 870734351
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.5",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 868996780
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 868996784
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.5.zip",
+        "state": "uploaded",
+        "id": 868996789
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.5.zip.sha256",
+        "state": "uploaded",
+        "id": 868996788
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.4",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 868778709
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 868778711
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.4.zip",
+        "state": "uploaded",
+        "id": 868778703
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.4.zip.sha256",
+        "state": "uploaded",
+        "id": 868778710
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.3",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 868693683
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 868693685
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.3.zip",
+        "state": "uploaded",
+        "id": 868693679
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.3.zip.sha256",
+        "state": "uploaded",
+        "id": 868693687
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.2",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 868562902
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 868562907
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.2.zip",
+        "state": "uploaded",
+        "id": 868562905
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.2.zip.sha256",
+        "state": "uploaded",
+        "id": 868562906
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.11",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 872178410
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 872178416
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.11.zip",
+        "state": "uploaded",
+        "id": 872178414
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.11.zip.sha256",
+        "state": "uploaded",
+        "id": 872178417
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.10",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 872000220
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 872000219
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.10.zip",
+        "state": "uploaded",
+        "id": 872000217
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.10.zip.sha256",
+        "state": "uploaded",
+        "id": 872000216
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.1",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 868449566
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 868449569
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.1.zip",
+        "state": "uploaded",
+        "id": 868449574
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.1.zip.sha256",
+        "state": "uploaded",
+        "id": 868449577
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.176",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 867867838
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 867867831
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.176.zip",
+        "state": "uploaded",
+        "id": 867867832
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.176.zip.sha256",
+        "state": "uploaded",
+        "id": 867867841
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.175",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 867516840
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 867516835
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.175.zip",
+        "state": "uploaded",
+        "id": 867516836
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.175.zip.sha256",
+        "state": "uploaded",
+        "id": 867516838
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.174",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 867147162
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 867147161
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.174.zip",
+        "state": "uploaded",
+        "id": 867147168
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.174.zip.sha256",
+        "state": "uploaded",
+        "id": 867147160
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.173",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 867060409
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 867060408
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.173.zip",
+        "state": "uploaded",
+        "id": 867060405
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.173.zip.sha256",
+        "state": "uploaded",
+        "id": 867060403
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.172",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 866992666
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 866992693
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.172.zip",
+        "state": "uploaded",
+        "id": 866992673
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.172.zip.sha256",
+        "state": "uploaded",
+        "id": 866992678
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.171",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 866925179
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 866925187
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.171.zip",
+        "state": "uploaded",
+        "id": 866925189
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.171.zip.sha256",
+        "state": "uploaded",
+        "id": 866925194
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.170",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 866798634
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 866798635
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.170.zip",
+        "state": "uploaded",
+        "id": 866798630
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.170.zip.sha256",
+        "state": "uploaded",
+        "id": 866798633
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.169",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 866736117
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 866736114
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.169.zip",
+        "state": "uploaded",
+        "id": 866736109
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.169.zip.sha256",
+        "state": "uploaded",
+        "id": 866736115
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.168",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 866652959
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 866652966
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.168.zip",
+        "state": "uploaded",
+        "id": 866652970
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.168.zip.sha256",
+        "state": "uploaded",
+        "id": 866652962
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.139.167",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 866544963
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 866544961
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.167.zip",
+        "state": "uploaded",
+        "id": 866544971
+      },
+      {
+        "name": "OSS_GG_Development_v1.4.139.167.zip.sha256",
+        "state": "uploaded",
+        "id": 866544964
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.24",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 886699044
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 886699062
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.24.zip",
+        "state": "uploaded",
+        "id": 886699064
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.24.zip.sha256",
+        "state": "uploaded",
+        "id": 886699060
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.22",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 886504967
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 886504970
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.22.zip",
+        "state": "uploaded",
+        "id": 886504953
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.22.zip.sha256",
+        "state": "uploaded",
+        "id": 886504973
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.20",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 886375162
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 886375168
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.20.zip",
+        "state": "uploaded",
+        "id": 886375157
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.20.zip.sha256",
+        "state": "uploaded",
+        "id": 886375156
+      }
+    ]
+  },
+  {
+    "tag_name": "v2.0.0.18",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 885779621
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 885779623
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.18.zip",
+        "state": "uploaded",
+        "id": 885779654
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.18.zip.sha256",
+        "state": "uploaded",
+        "id": 885779668
+      }
+    ]
+  }
+]
