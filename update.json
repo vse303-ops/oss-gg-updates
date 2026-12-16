@@ -1,5 +1,32 @@
 [
   {
+    "tag_name": "v2.0.0.29",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe",
+        "state": "uploaded",
+        "id": 888012056
+      },
+      {
+        "name": "OSS_GG_Development_Setup_x64.exe.sha256",
+        "state": "uploaded",
+        "id": 888012128
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.29.zip",
+        "state": "uploaded",
+        "id": 888012158
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.29.zip.sha256",
+        "state": "uploaded",
+        "id": 888012191
+      }
+    ]
+  },
+  {
     "tag_name": "v2.0.0.28",
     "draft": false,
     "prerelease": false,
