@@ -1,0 +1,38 @@
+name: Attach verified 2.0.0.42 extension to draft
+on:
+  push:
+    branches: [builds/extension-2.0.0.42]
+    paths: ['.github/workflows/attach-42.yml']
+permissions:
+  contents: write
+jobs:
+  upload:
+    if: github.repository == 'vse303-ops/oss-gg-updates'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify the bundle and attach only the ZIP and SHA-256
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v2.0.0.42
+          zip=OSS_GG_Development_v2.0.0.42.zip
+          hash=cf5f321f918657682759b6927c3878e2c7bc8e78024c6f8100a7207d04c7b72a
+          echo "$hash  $zip" | sha256sum --check -
+          sha256sum "$zip" | cmp - "$zip.sha256"
+          unzip -tq "$zip"
+          unzip -p "$zip" manifest.json | jq -e '.version=="2.0.0.42"'
+          unzip -p "$zip" private-config.js | grep -q 'OSS_PRIVATE_CONFIG=null;'
+          gh api repos/vse303-ops/oss-gg-updates/releases/490714723 > "$RUNNER_TEMP/draft.json"
+          jq -e --arg t "$tag" '.draft and .tag_name==$t and (.prerelease==false)' "$RUNNER_TEMP/draft.json"
+          for f in "$zip" "$zip.sha256"; do
+            if ! jq -e --arg n "$f" 'any(.assets[]; .name==$n)' "$RUNNER_TEMP/draft.json" >/dev/null; then
+              gh release upload "$tag" "$f" --repo vse303-ops/oss-gg-updates
+            fi
+          done
+          gh api repos/vse303-ops/oss-gg-updates/releases/490714723 | jq -e --arg zip "$zip" --arg digest "sha256:$hash" '.draft and ([.assets[].name]|sort)==[$zip,($zip+".sha256")] and any(.assets[]; .name==$zip and .digest==$digest) and all(.assets[]; .state=="uploaded")'
