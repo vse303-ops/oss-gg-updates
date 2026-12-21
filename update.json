@@ -1,5 +1,22 @@
 [
   {
+    "tag_name": "v2.0.0.42",
+    "draft": false,
+    "prerelease": false,
+    "assets": [
+      {
+        "name": "OSS_GG_Development_v2.0.0.42.zip",
+        "state": "uploaded",
+        "id": 914039073
+      },
+      {
+        "name": "OSS_GG_Development_v2.0.0.42.zip.sha256",
+        "state": "uploaded",
+        "id": 914039161
+      }
+    ]
+  },
+  {
     "tag_name": "v2.0.0.30",
     "draft": false,
     "prerelease": false,
