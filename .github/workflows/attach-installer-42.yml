@@ -1,0 +1,38 @@
+name: Attach tested Windows installer to OSS GG 2.0.0.42
+on:
+  push:
+    branches: [builds/installer-2.0.0.42]
+    paths: ['.github/workflows/attach-installer-42.yml']
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'vse303-ops/oss-gg-updates'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify tested installer and add the two files to the existing release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo=vse303-ops/oss-gg-updates
+          tag=v2.0.0.42
+          exe=OSS_GG_Development_Setup_x64.exe
+          sha=fe9edbd0d8f5192817b841bf0d4aa0e1c9f622ea85d186e43e20ca9f69b08da5
+          echo "$sha  $exe" | sha256sum --check -
+          sha256sum "$exe" | cmp - "$exe.sha256"
+          gh api "repos/$repo/actions/runs/50730698987" | jq -e '.head_sha=="9f34ea35793bb22343ee0346b184ae72ccbbe7e2" and .conclusion=="success"'
+          gh api "repos/$repo/releases/tags/$tag" > "$RUNNER_TEMP/current"
+          jq -e '.id==490714723 and .draft==false and .prerelease==false and any(.assets[]; .name=="OSS_GG_Development_v2.0.0.42.zip" and .digest=="sha256:cf5f321f918657682759b6927c3878e2c7bc8e78024c6f8100a7207d04c7b72a")' "$RUNNER_TEMP/current"
+          for file in "$exe.sha256" "$exe"; do
+            if ! jq -e --arg f "$file" 'any(.assets[]; .name==$f)' "$RUNNER_TEMP/current" >/dev/null; then
+              gh release upload "$tag" -R "$repo" "$file"
+            fi
+            curl -fsSL --retry 3 --retry-all-errors "https://github.com/$repo/releases/download/$tag/$file" -o "$RUNNER_TEMP/$file"
+            cmp "$file" "$RUNNER_TEMP/$file"
+          done
