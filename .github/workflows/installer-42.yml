@@ -1,0 +1,62 @@
+name: Check Windows installer 2.0.0.42
+on:
+  push:
+    branches: [builds/installer-2.0.0.42]
+    paths: ['.github/workflows/installer-42.yml']
+permissions:
+  contents: read
+env:
+  EXE: OSS_GG_Development_Setup_x64.exe
+  EXPECTED: fe9edbd0d8f5192817b841bf0d4aa0e1c9f622ea85d186e43e20ca9f69b08da5
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify and scan the release installer with ClamAV
+        run: |
+          echo "$EXPECTED  $EXE" | sha256sum -c -
+          sha256sum "$EXE" | cmp - "$EXE.sha256"
+          docker run --rm --network none --volume "$PWD/$EXE:/check/$EXE:ro" --entrypoint clamscan clamav/clamav:stable "/check/$EXE"
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify checksum and report Defender availability
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ((Get-FileHash $env:EXE).Hash -ne $env:EXPECTED) { throw "Installer checksum mismatch" }
+          $service = Get-Service WinDefend -ErrorAction SilentlyContinue
+          if (!$service -or $service.Status -ne 'Running' -or !(Get-Command Get-MpComputerStatus -ErrorAction SilentlyContinue)) {
+            Write-Warning "Defender is unavailable on this runner"
+            exit 0
+          }
+          $status = Get-MpComputerStatus
+          if (!$status.AntivirusEnabled) { Write-Warning "Defender is not active"; exit 0 }
+          if ($status.AntivirusSignatureAge -gt 1) { Update-MpSignature }
+          Write-Host "Defender version $((Get-MpComputerStatus).AntivirusSignatureVersion)"
+          $exe = (Resolve-Path $env:EXE).Path
+          Start-MpScan -ScanType CustomScan -ScanPath $exe
+          if (Get-MpThreatDetection | Where-Object { $_.Resources -like "*$exe*" }) { throw "Threat detected" }
+          if ((Get-FileHash $exe).Hash -ne $env:EXPECTED) { throw "Installer changed" }
+          Write-Host 'Defender scan completed without detection'
+          'SCANNED=true' | Out-File $env:GITHUB_ENV -Append -Encoding utf8
+      - name: Run Windows setup self-test in temporary folders
+        shell: powershell
+        run: |
+          $exe = (Resolve-Path $env:EXE).Path
+          if ((Get-FileHash $exe).Hash -ne $env:EXPECTED) { throw "Installer checksum mismatch" }
+          $p = Start-Process -FilePath $exe -ArgumentList '--self-test' -PassThru -Wait
+          if ($p.ExitCode -ne 0) { throw "Self-test failed with code $($p.ExitCode)" }
+          if ($env:SCANNED -eq 'true') {
+            if (Get-MpThreatDetection | Where-Object { $_.Resources -like "*$exe*" }) { throw "Threat detected" }
+          }
+          if ((Get-FileHash $exe).Hash -ne $env:EXPECTED) { throw "Installer changed" }
+          Write-Host 'Setup self-test passed'
