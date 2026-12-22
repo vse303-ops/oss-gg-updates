@@ -1,0 +1,26 @@
+name: Attach checked 2.0.0.43 files
+on:
+  push:
+    branches: [builds/installer-2.0.0.43]
+    paths: ['.github/workflows/attach-43.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  attach:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 44eecd1d67f378ee6e1fee0cc90d45d30746dacc
+          persist-credentials: false
+      - name: Verify tests and attach files to draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo=vse303-ops/oss-gg-updates
+          gh api repos/$repo/actions/runs/51047443507 | jq -e '.conclusion=="success" and .head_sha=="44eecd1d67f378ee6e1fee0cc90d45d30746dacc"'
+          gh api repos/$repo/releases/492719211 | jq -e '.draft and .tag_name=="v2.0.0.43"'
+          sha256sum --check *.sha256
+          gh release upload v2.0.0.43 -R "$repo" OSS_GG_Development_Setup_x64.exe{,.sha256} OSS_GG_Development_v2.0.0.43.zip{,.sha256}
